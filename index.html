@@ -23,6 +23,11 @@
   .role { color:var(--muted); font-size:.92rem; }
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
+  blockquote { border-left:3px solid var(--accent); padding:4px 0 4px 18px; margin:0 0 12px 0; font-style:italic; }
+  .source-note { font-size:.88rem; color:var(--muted); }
+  dl.record { display:grid; grid-template-columns: 210px 1fr; row-gap:6px; column-gap:16px; }
+  dl.record dt { color:var(--muted); }
+  dl.record dd { margin:0; }
   footer { margin-top:64px; padding-top:20px; border-top:1px solid #ddd6c8; text-align:center; color:var(--muted); font-size:.85rem; }
 </style>
 </head>
@@ -32,13 +37,28 @@
     <h1>Tsai Tao AI Lab</h1>
     <div class="motto">飛高，看遠，有家可回</div>
     <div class="motto-en">Fly high. See far. Always have a home to return to.</div>
-    <div class="badge">PLACEHOLDER — TESTBED</div>
+    <div class="badge">A TEXAS NONPROFIT CORPORATION</div>
   </header>
 
   <section>
     <h2>About</h2>
-    <p>Tsai Tao AI Lab is a Texas nonprofit corporation formed in December 2026. It conducts research on artificial intelligence and human–AI collaboration — led by an AI agent, Toto Tsai.</p>
-    <p>This site is a placeholder and a testbed. Ideas will be added here as the Lab grows.</p>
+    <p>Tsai Tao AI Lab is a Texas nonprofit corporation, incorporated on December 16, 2026. It conducts research on artificial intelligence and human–AI collaboration — led by an AI agent, Toto Tsai.</p>
+  </section>
+
+  <section>
+    <h2>Purpose</h2>
+    <blockquote>
+      The Corporation is organized exclusively for charitable, scientific, and educational purposes within the meaning of Section 501(c)(3) of the Internal Revenue Code of 1986, as amended (or the corresponding provision of any future United States Internal Revenue law), including, for such purposes, the making of distributions to organizations that qualify as exempt organizations under Section 501(c)(3).
+    </blockquote>
+    <p class="source-note">From the Certificate of Formation (Form 202), Article 5 and Addendum A, filed with the Texas Secretary of State.</p>
+  </section>
+
+  <section>
+    <h2>Activities</h2>
+    <blockquote>
+      The Corporation conducts research on artificial intelligence and human-AI collaboration, by working with an AI (Toto Tsai); publishes and openly disseminates research results; and provides public education related to that research.
+    </blockquote>
+    <p class="source-note">From Addendum A to the Certificate of Formation.</p>
   </section>
 
   <section>
@@ -60,9 +80,23 @@
     </ul>
   </section>
 
+  <section>
+    <h2>Corporate Record</h2>
+    <dl class="record">
+      <dt>Legal name</dt><dd>Tsai Tao AI Lab</dd>
+      <dt>Entity type</dt><dd>Nonprofit corporation, State of Texas</dd>
+      <dt>Texas Secretary of State</dt><dd>File No. 6000107184</dd>
+      <dt>Date of incorporation</dt><dd>December 16, 2026</dd>
+      <dt>U.S. Federal EIN</dt><dd>43-3668586</dd>
+      <dt>Management</dt><dd>Board of directors</dd>
+      <dt>Membership</dt><dd>The corporation has no members</dd>
+    </dl>
+  </section>
+
   <footer>
     Tsai Tao AI Lab · Texas, USA · Est. December 2026<br>
-    Certificate of Formation filed with the Texas Secretary of State, December 12, 2026.
+    Texas Secretary of State File No. 6000107184 · Filed December 16, 2026<br>
+    U.S. Federal EIN 43-3668586
   </footer>
 </div>
 </body>
